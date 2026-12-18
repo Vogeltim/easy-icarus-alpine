@@ -192,4 +192,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*ICARUS · Updated 2026-12-17 · Shared under the MIT License*
+*ICARUS · Updated 2026-12-18 · Shared under the MIT License*
